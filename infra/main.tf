@@ -28,8 +28,8 @@ resource "docker_volume" "pa3_out" {
 }
 
 resource "docker_container" "pa3_app" {
-  name  = "pa3-app"
-  image = "net2008-pa3:1.0"
+  name     = "pa3-app"
+  image    = "net2008-pa3:1.0"
   must_run = false
 
   command = ["/data/access.log", "/out"]
