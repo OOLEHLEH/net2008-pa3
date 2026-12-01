@@ -1,0 +1,14 @@
+# Terraform
+infra/.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+infra/crash.log
+
+# Python
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
