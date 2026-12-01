@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Access Log Report</title>
+</head>
+<body>
+    <h1>Access Log Report</h1>
+    <p>Student: {{ student_id_last4 }}</p>
+    <p>Total Requests: {{ report_summary.total_requests }}</p>
+    <p><a href="/summary.json">JSON Summary</a></p>
+    <p><a href="/summary.xml">XML Summary</a></p>
+</body>
+</html>
