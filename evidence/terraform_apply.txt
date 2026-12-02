@@ -1,0 +1,54 @@
+[0m[1mdocker_network.pa3_net: Refreshing state... [id=7b7b1079012bae42441bfe06c351809e132393bf37a71daa506652ae7c6be7d1][0m
+[0m[1mdocker_volume.pa3_out: Refreshing state... [id=pa3-out][0m
+[0m[1mdocker_container.pa3_app: Refreshing state... [id=6769db29df229a08e60ddd5f28251f234db42d9e13662fcbb071a84585de77ac][0m
+[0m[1mdocker_container.pa3_report: Refreshing state... [id=dc4a0ad3f5e6ad454e5d1c31877e18106c8dfdd3a1d3ee8cf05f7d6bf3e23157][0m
+
+Terraform used the selected providers to generate the following execution
+plan. Resource actions are indicated with the following symbols:
+  [33m~[0m update in-place[0m
+
+Terraform will perform the following actions:
+
+[1m  # docker_container.pa3_app[0m will be updated in-place
+[0m  [33m~[0m[0m resource "docker_container" "pa3_app" {
+        id                                          = "6769db29df229a08e60ddd5f28251f234db42d9e13662fcbb071a84585de77ac"
+        name                                        = "pa3-app"
+        [90m# (51 unchanged attributes hidden)[0m[0m
+
+      [31m-[0m[0m mounts {
+          [31m-[0m[0m read_only = false [90m-> null[0m[0m
+          [31m-[0m[0m source    = "pa3-out" [90m-> null[0m[0m
+          [31m-[0m[0m target    = "/out" [90m-> null[0m[0m
+          [31m-[0m[0m type      = "volume" [90m-> null[0m[0m
+        }
+      [31m-[0m[0m mounts {
+          [31m-[0m[0m read_only = true [90m-> null[0m[0m
+          [31m-[0m[0m source    = "C:/Users/oolehleh_/Documents/School/NET2008/pa3/data" [90m-> null[0m[0m
+          [31m-[0m[0m target    = "/data" [90m-> null[0m[0m
+          [31m-[0m[0m type      = "bind" [90m-> null[0m[0m
+        }
+      [32m+[0m[0m mounts {
+          [32m+[0m[0m read_only = true
+          [32m+[0m[0m source    = "/mnt/c/Users/oolehleh_/Documents/School/NET2008/pa3/data"
+          [32m+[0m[0m target    = "/data"
+          [32m+[0m[0m type      = "bind"
+        }
+      [32m+[0m[0m mounts {
+          [32m+[0m[0m source = "pa3-out"
+          [32m+[0m[0m target = "/out"
+          [32m+[0m[0m type   = "volume"
+        }
+
+        [90m# (2 unchanged blocks hidden)[0m[0m
+    }
+
+[1mPlan:[0m [0m0 to add, 1 to change, 0 to destroy.
+[0m[1mdocker_container.pa3_app: Modifying... [id=6769db29df229a08e60ddd5f28251f234db42d9e13662fcbb071a84585de77ac][0m[0m
+[0m[1mdocker_container.pa3_app: Modifications complete after 0s [id=6769db29df229a08e60ddd5f28251f234db42d9e13662fcbb071a84585de77ac][0m
+[0m[1m[32m
+Apply complete! Resources: 0 added, 1 changed, 0 destroyed.[0m
+[0m[1m[32m
+Outputs:
+
+[0mreport_url = "http://localhost:8800"
+student_id_last4 = "8024"

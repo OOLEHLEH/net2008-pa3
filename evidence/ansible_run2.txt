@@ -1,0 +1,32 @@
+
+PLAY [Bootstrap Python on report container] ************************************
+
+TASK [Install Python 3] ********************************************************
+ok: [pa3-report]
+
+PLAY [Configure report container] **********************************************
+
+TASK [Gathering Facts] *********************************************************
+ok: [pa3-report]
+
+TASK [Install Nginx] ***********************************************************
+ok: [pa3-report]
+
+TASK [Copy Nginx site configuration] *******************************************
+ok: [pa3-report]
+
+TASK [Read report summary] *****************************************************
+ok: [pa3-report]
+
+TASK [Parse report summary] ****************************************************
+ok: [pa3-report]
+
+TASK [Create report webpage] ***************************************************
+ok: [pa3-report]
+
+TASK [Ensure Nginx is running] *************************************************
+ok: [pa3-report]
+
+PLAY RECAP *********************************************************************
+pa3-report                 : ok=8    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+
